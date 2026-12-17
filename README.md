@@ -18,6 +18,7 @@ Cursores animados para Windows (`.ani`) criados e adaptados por **Alessandro Lob
 | [Alessandro Galaxy Neon Ultra Cintilante](#alessandro-galaxy-neon-ultra-cintilante) | 16 estrelinhas bem pequenas cintilando em volta, efeito de poeira de estrelas. (teste), 40 frames, ciclo de 1,33 s | 29 |
 | [Alessandro Galaxy Neon Ultra Suave](#alessandro-galaxy-neon-ultra-suave) | Neon Ultra com pulso, brilho e estrelas mais discretos, para uso diário. (teste), 40 frames, ciclo de 1,33 s | 29 |
 | [Alessandro Galaxy Neon Ultra Oceano](#alessandro-galaxy-neon-ultra-oceano) | Mesmo efeito do Ultra Arco-iris (estrelinhas e pulso), com o espectro comprimido em tons azulados: turquesa, ciano, azul e anil. (teste), 40 frames, ciclo de 1,33 s | 29 |
+| [Alessandro Galaxy Neon Ultra Centro Intense](#alessandro-galaxy-neon-ultra-centro-intense) | Igual ao Neon Ultra, mas só na seta normal (normal.ani): linha mais grossa e colorida, centro preto quase do tamanho original, halo externo e estrelas 25% maiores (teste). 40 frames, ciclo de 1,33 s | 29 |
 | [Alessandro Galaxy Neon Onda](#alessandro-galaxy-neon-onda) | Mesmas cores neon, com uma onda de cor que desce de cima para baixo passando por todo o cursor | 29 |
 | [Alessandro Galaxy Laranja](#alessandro-galaxy-laranja) | Brilho laranja e amarelo animado no mesmo padrão de onda | 29 |
 | [Alessandro Galaxy Arco-iris](#alessandro-galaxy-arco-iris) | Espectro arco-íris completo deslizando pelo cursor | 29 |
@@ -122,6 +123,14 @@ Mesmo efeito do Ultra Arco-iris (estrelinhas e pulso), com o espectro comprimido
 ![Alessandro Galaxy Neon Ultra Oceano](docs/previews/galaxy-neon-ultra-oceano/visao-geral.gif)
 
 Pasta: [`Alessandro Galaxy Neon Ultra Oceano/`](Alessandro%20Galaxy%20Neon%20Ultra%20Oceano/) · Instalador: `Instalar Alessandro Galaxy Neon Ultra Oceano.bat`
+
+## Alessandro Galaxy Neon Ultra Centro Intense
+
+Igual ao Neon Ultra, mas só na seta normal (normal.ani): linha mais grossa e colorida, centro preto quase do tamanho original, halo externo e estrelas 25% maiores (teste).
+
+![Alessandro Galaxy Neon Ultra Centro Intense](docs/previews/galaxy-neon-ultra-centro-intense/visao-geral.gif)
+
+Pasta: [`Alessandro Galaxy Neon Ultra Centro Intense/`](Alessandro%20Galaxy%20Neon%20Ultra%20Centro%20Intense/) · Instalador: `Instalar Alessandro Galaxy Neon Ultra Centro Intense.bat`
 
 ## Alessandro Galaxy Neon Onda
 
